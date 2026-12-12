@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-014840-E19C-ZelinskyFactorialSequenceIncreaseDensities",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $m$, let $\\sigma(m)$ be the sum of its positive divisors and define\n$$h(m)=\\frac{\\sigma(m)}{m},\\qquad H(m)=\\prod_{\\substack{p\\mid m\\\\ p\\ \\mathrm{prime}}}\\frac{p}{p-1},$$\nwhere each distinct prime divisor occurs once. For positive integers $n$, the paper gives the formulas\n$$A(n)=h(n!+1),\\qquad B(n)=h(n!-1),\\qquad C(n)=H(n!+1),\\qquad D(n)=H(n!+1).$$\nThe printed definitions of $C$ and $D$ coincide.\n\nFor each $X\\in\\{A,B,C,D\\}$, set\n$$S_X=\\{n\\in\\mathbb Z_{>0}: X(n)<X(n+1)\\}.$$\nDetermine the natural density of each set by evaluating the limit\n$$\\lim_{N\\to\\infty}\\frac{\\#\\{n\\in S_X:1\\le n\\le N\\}}{N}.$$\nGive the value when the limit exists and prove nonexistence for any limit that fails to exist. Zelinsky conjectures that $S_A$ has natural density $\\tfrac12$.",
+          "title": "Natural densities of strict increases for Zelinsky’s factorial sequences",
+          "value": "The problem asks how often a step increases in sequences built from the sum of divisors and the product over distinct prime divisors of shifted factorials. It asks for asymptotic frequencies even though the underlying ratios approach one."
+        },
+        "zh": {
+          "statement": "对正整数 $m$，令 $\\sigma(m)$ 为其所有正因子之和，并定义\n$$h(m)=\\frac{\\sigma(m)}{m},\\qquad H(m)=\\prod_{\\substack{p\\mid m\\\\ p\\ \\mathrm{prime}}}\\frac{p}{p-1},$$\n其中每个不同的素因子恰出现一次。对正整数 $n$，论文给出的公式为\n$$A(n)=h(n!+1),\\qquad B(n)=h(n!-1),\\qquad C(n)=H(n!+1),\\qquad D(n)=H(n!+1).$$\n印刷版对 $C$ 和 $D$ 给出了相同定义。\n\n对每个 $X\\in\\{A,B,C,D\\}$，记\n$$S_X=\\{n\\in\\mathbb Z_{>0}: X(n)<X(n+1)\\}.$$\n求各集合的自然密度，即确定极限\n$$\\lim_{N\\to\\infty}\\frac{\\#\\{n\\in S_X:1\\le n\\le N\\}}{N}.$$\n若极限存在，给出其值。若极限不存在，证明其不存在。泽林斯基猜测 $S_A$ 的自然密度为 $\\tfrac12$。",
+          "title": "泽林斯基阶乘序列严格上升指标的自然密度",
+          "value": "本题比较阶乘平移所对应的丰度比与素因子乘积，研究这些趋于一的序列各有多大比例的相邻项严格上升。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Joshua Zelinsky"
+        ],
+        "locator": "Section Three, opening paragraph of page seventeen, immediately before Conjecture Thirty-Six.",
+        "path": "README.md",
+        "prior_credit": "Joshua Zelinsky posed the density question and proposed one half for the factorial plus one abundancy ratio.",
+        "revision": "9ec00fd12ef31b7c1be6c8f45f710db9bd2b4d3b",
+        "sha256": "26da140cfe7afd6b42235ae29563f85a922f3654f5380281bcb5167cb6012b12"
+      },
+      "state": "preparing",
+      "target_digest": "3ca69f0d32d617cf3b7493b6e664ca93a85c7591e6c0ee36eb8fd48bd5e1d2c6"
+    }
+  }
 }
